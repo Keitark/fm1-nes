@@ -14,7 +14,7 @@ from jl_formats import AREA, SECTOR, SIZE, plan_digest, prepare
 
 TOOL_PIN = 'adb3f18889e88ac512ce0a3c4d8cc3d3cb30696a'
 TOOL_HASHES = {
-    'jluboottool.py': '1ba91d8cd1a8faa7c33b5335a96deea717c993078da80befd1bc3702a14833d3',
+    'jluboottool.py': '93cbc35198c78d1cb0d79b4b84df78dc42bf5bc324006f0ff88409d29fe6b94b',
     'jltech/uboot.py': 'c1301181d2dc2869bc7c8498d7cc11f8aaf95129adb5e583207b475a6a9ef553',
     'scsiio/win32port.py': '17c540f23c457318f7f971fd6aa8bf17f09d42fb69347749dd3000af31daf4e9',
 }

@@ -106,7 +106,10 @@ automatically license vendor-derived RAM-loader binaries; review those separatel
 
 Prepare physical recovery first; use stable power and the exact FM-1 disk path.
 Do not guess `PHYSICALDRIVE3`: the commands below are examples. Every invocation
-checks `WL82 UBOOT1.00 1.00` and SPI NOR ID `0x856014`. Windows raw-disk access
+checks `WL82 UBOOT1.00 1.00` and SPI NOR ID `0x856014` (Puya P25Q80) or
+`0xB36014` (UCUN UC25HQ80). UC25HQ80 support is provisional: the app-only
+path has not been bench-qualified on the new flash, so taking a full backup
+before any write is essential. Windows raw-disk access
 may require elevation: use the existing elevated terminal/session and interpreter.
 This wrapper does not change the existing persistent broker or configure UAC.
 
