@@ -240,7 +240,7 @@ index 04b9e05..eadf2ea 100644
  
      try:
          ondev = loader.online_device()
-+        if fm1_guarded and ondev != {'type':3,'id':0x856014}:
++        if fm1_guarded and ondev not in ({'type':3,'id':0x856014}, {'type':3,'id':0xB36014}):  # 0xB36014 = UC25HQ80, provisional: not bench-qualified
 +            raise SCSIException('FM-1 flash identity mismatch')
          print('  - Online device:')
          print('     ID: 0x%06x' % ondev['id'])
